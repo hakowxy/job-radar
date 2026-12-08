@@ -1,5 +1,507 @@
 [
 {
+"title": "BI Analyst – Schwerpunkt Qlik Sense",
+"company": "ROTHENBERGER Gruppe",
+"city": "Kelkheim (Taunus)",
+"region": "Hessen",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-ff1d9a1e_JB5308341-S"
+},
+"ba_ref": "13635-ff1d9a1e_JB5308341-S",
+"categories": [
+"bi"
+],
+"id": "82a8059ad07e",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "unknown",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Logistics Process & Data Analyst",
+"company": "Mitsubishi Electric Europe B.V.",
+"city": "Ratingen",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20426-2394447-S"
+},
+"ba_ref": "20426-2394447-S",
+"categories": [
+"data_analyst"
+],
+"id": "09038c164576",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "unknown",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Business Intelligence Specialist Service Applications/ After Sales",
+"company": "Toshiba TEC Germany Imaging Systems GmbH",
+"city": "Neuss",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-08",
+"remote": true,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129790-S"
+},
+"ba_ref": "10001-1004129790-S",
+"categories": [
+"bi"
+],
+"id": "677eb723f1c8",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Business Data Analyst Sales",
+"company": "Fresenius SE & Co. KG aA",
+"city": "Bad Homburg vor der Höhe",
+"region": "Hessen",
+"posted": "2026-12-08",
+"remote": true,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15412-109552X357891-S"
+},
+"ba_ref": "15412-109552X357891-S",
+"categories": [
+"data_analyst"
+],
+"id": "1ac9a190a6b3",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 2,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "(Senior) Consultant Actuarial Services & Data Analytics",
+"company": "PricewaterhouseCoopers GmbH WPG",
+"city": "Düsseldorf",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988990587-S"
+},
+"ba_ref": "18989-988990587-S",
+"categories": [
+"data_analyst"
+],
+"id": "9d5cb9db529f",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "(Senior) Consultant Actuarial Services & Data Analytics",
+"company": "PricewaterhouseCoopers GmbH WPG",
+"city": "Frankfurt am Main",
+"region": "Hessen",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988990584-S"
+},
+"ba_ref": "18989-988990584-S",
+"categories": [
+"data_analyst"
+],
+"id": "7adebb8e8de5",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "(Senior) Consultant Actuarial Services & Data Analytics",
+"company": "PricewaterhouseCoopers GmbH WPG",
+"city": "München",
+"region": "Bayern",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988990589-S"
+},
+"ba_ref": "18989-988990589-S",
+"categories": [
+"data_analyst"
+],
+"id": "f79e2a65876b",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "(Senior) Consultant Actuarial Services & Data Analytics",
+"company": "PricewaterhouseCoopers GmbH WPG",
+"city": "Berlin",
+"region": "Berlin",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988990579-S"
+},
+"ba_ref": "18989-988990579-S",
+"categories": [
+"data_analyst"
+],
+"id": "01928894b888",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "(Senior) Consultant Actuarial Services & Data Analytics",
+"company": "PricewaterhouseCoopers GmbH WPG",
+"city": "Hamburg",
+"region": "Hamburg",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988990582-S"
+},
+"ba_ref": "18989-988990582-S",
+"categories": [
+"data_analyst"
+],
+"id": "724bead38fce",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Senior / Staff Product Analyst - (Logistics, Service)",
+"company": "Delivery Hero SE",
+"city": "Berlin",
+"region": "Berlin",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20390-B-JR0087517-S"
+},
+"ba_ref": "20390-B-JR0087517-S",
+"categories": [
+"data_analyst"
+],
+"id": "0e817b60cb71",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "en",
+"jd_lang_basis": "jd",
+"german": "not_needed",
+"exp_min": 5,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Engineer",
+"company": "PricewaterhouseCoopers GmbH WPG",
+"city": "Stuttgart",
+"region": "Baden-Württemberg",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-989000766-S"
+},
+"ba_ref": "18989-989000766-S",
+"categories": [
+"analytics_eng"
+],
+"id": "bdfcdf2fdfd5",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "entry",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "(Senior) Data Engineer",
+"company": "FTAPI",
+"city": "München",
+"region": "Bayern",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-c4432759_JB5311946-S"
+},
+"ba_ref": "13635-c4432759_JB5311946-S",
+"categories": [
+"analytics_eng"
+],
+"id": "5efcac740931",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "en",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Senior Data Engineer",
+"company": "Alexander Thamm GmbH",
+"city": "München",
+"region": "Bayern",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-ad3d00c8_JB5308501-S"
+},
+"ba_ref": "13635-ad3d00c8_JB5308501-S",
+"categories": [
+"analytics_eng"
+],
+"id": "e70a4276d140",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 4,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "BI Engineer – Data Engineering & KI-Infrastruktur",
+"company": "zollsoft GmbH",
+"city": "Hamburg",
+"region": "Hamburg",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-9b04be34_JB5316513-S"
+},
+"ba_ref": "13635-9b04be34_JB5316513-S",
+"categories": [
+"bi"
+],
+"id": "7065f1f07ba2",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "unknown",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "HR Advisor Reporting & Analytics",
+"company": "Speira GmbH Headquarters",
+"city": "Grevenbroich",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208961180-S"
+},
+"ba_ref": "10000-1208961180-S",
+"categories": [
+"bi"
+],
+"id": "fee869c42a1b",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Engineer",
+"company": "Zoi",
+"city": "Berlin, Berlin, Germany",
+"region": "Berlin",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitnow"
+],
+"links": {
+"arbeitnow": "https://www.arbeitnow.com/jobs/companies/zoi/data-engineer-berlin-458113"
+},
+"categories": [
+"analytics_eng"
+],
+"id": "b2bf9f38ff23",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "en",
+"jd_lang_basis": "jd",
+"german": "plus",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Engineer - AI Pipelines & DataOps",
+"company": "Intersnack IT KG",
+"city": "Düsseldorf, Nordrhein-Westfalen, Germany",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-07",
+"remote": false,
+"sources": [
+"arbeitnow"
+],
+"links": {
+"arbeitnow": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-engineer-ai-pipelines-dataops-dusseldorf-56174"
+},
+"categories": [
+"analytics_eng"
+],
+"id": "6bbd4fe85754",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"jd_lang": "en",
+"jd_lang_basis": "jd",
+"german": "plus",
+"exp_min": null,
+"level": "unknown",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Senior Data Engineer – Diagnostics Big Data & Cloud",
+"company": "Roche Diagnostics GmbH",
+"city": "Penzberg",
+"region": "Bayern",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13106-501264570-S"
+},
+"ba_ref": "13106-501264570-S",
+"categories": [
+"analytics_eng"
+],
+"id": "f2e8ffabfd79",
+"first_seen": "2026-12-07",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "senior",
+"has_jd": true,
+"enriched": 1,
+"last_seen": "2026-12-08"
+},
+{
 "title": "Data Analyst - Product Analytics & Tracking",
 "company": "JobRad GmbH",
 "city": "Freiburg im Breisgau",
@@ -18,14 +520,14 @@
 ],
 "id": "7e55953f71d5",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 3,
 "level": "associate",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "IT Business Intelligence Professional",
@@ -46,14 +548,14 @@
 ],
 "id": "eb6e837e4235",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 3,
 "level": "associate",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Business Intelligence Analyst Sales",
@@ -74,14 +576,14 @@
 ],
 "id": "7601a0febcdb",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 3,
 "level": "senior",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Dualstudent/in Wirtschaftsinformatik (Bachelor of Science) Business Intelligence",
@@ -102,14 +604,14 @@
 ],
 "id": "87f35e35e55f",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Professional Data-Engineer",
@@ -130,42 +632,14 @@
 ],
 "id": "abab3be2911c",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 3,
 "level": "senior",
 "has_jd": true,
-"enriched": 1
-},
-{
-"title": "Senior Data Engineer – Diagnostics Big Data & Cloud",
-"company": "Roche Diagnostics GmbH",
-"city": "Penzberg",
-"region": "Bayern",
-"posted": "2026-12-07",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13106-500626060-S"
-},
-"ba_ref": "13106-500626060-S",
-"categories": [
-"analytics_eng"
-],
-"id": "f2e8ffabfd79",
-"first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 3,
-"level": "senior",
-"has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "BI Developer Schwerpunkt Microsoft Fabric & Power BI",
@@ -186,14 +660,14 @@
 ],
 "id": "d095e6c2512b",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Spezialist Business Intelligence & KI",
@@ -213,14 +687,14 @@
 ],
 "id": "689c2a23de74",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "FinOps Data Analyst & Consultant",
@@ -240,14 +714,14 @@
 ],
 "id": "fb78adcdd936",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "en",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data / BI Analyst - Operations",
@@ -267,14 +741,14 @@
 ],
 "id": "98d7442496e6",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "(Senior) Analytics Engineer / BI Developer",
@@ -295,14 +769,14 @@
 ],
 "id": "3a787638e72b",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 3,
 "level": "senior",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Engineer",
@@ -322,14 +796,14 @@
 ],
 "id": "88af0478fd6a",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "en",
 "jd_lang_basis": "jd",
 "german": "not_needed",
 "exp_min": 5,
 "level": "senior",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Robotics Data Engineer Data Generation & Curation",
@@ -349,14 +823,14 @@
 ],
 "id": "e66b30aeb2ee",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-07",
 "jd_lang": "en",
 "jd_lang_basis": "jd",
 "german": "not_needed",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Analyst (Mensch) mit dem Schwerpunkt Go-to-Market & Insights",
@@ -410,7 +884,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Microsoft BI Entwickler",
@@ -438,7 +912,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Junior Data Analyst - Datenqualität & KI im Risikocontrolling",
@@ -494,7 +968,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Engineer:in – Data Intelligence & AI",
@@ -550,7 +1024,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Teamleiter Data, Reporting & Analytics",
@@ -578,7 +1052,7 @@
 "level": "lead",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Analyst",
@@ -606,7 +1080,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer",
@@ -634,7 +1108,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Datenanalyst für Healthcare-Daten und Transformation, Bamberg",
@@ -662,7 +1136,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Referent Data & Reporting",
@@ -690,7 +1164,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Analyst - Operations",
@@ -746,7 +1220,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer",
@@ -774,7 +1248,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "BI Domain Data Expert",
@@ -802,35 +1276,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
-},
-{
-"title": "SAP Consultant BW/BI/SAC",
-"company": "LEONHARD WEISS GmbH & Co. KG",
-"city": "Göppingen-Voralb",
-"region": "Baden-Württemberg",
-"posted": "2026-12-03",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5017963556-S"
-},
-"ba_ref": "12288-5017963556-S",
-"categories": [
-"bi"
-],
-"id": "c5dd37ec086b",
-"first_seen": "2026-12-04",
-"last_seen": "2026-12-04",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1
+"last_seen": "2026-12-08"
 },
 {
 "title": "Haema GmbH: Data Analyst / Data Engineer",
@@ -859,7 +1305,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer* in der Bioinformatik",
@@ -887,7 +1333,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer",
@@ -915,7 +1361,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer / Scientist Payment",
@@ -943,7 +1389,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "(Senior) Data Engineer",
@@ -971,7 +1417,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Engineer / Schwerpunkt Scala & Spark",
@@ -999,7 +1445,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Datenanalyst Vermögensschadenhaftpflicht",
@@ -1027,7 +1473,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Engineer",
@@ -1055,7 +1501,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Reporting Specialist",
@@ -1137,7 +1583,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Business Intelligence Analyst Logistik",
@@ -1165,7 +1611,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Abteilungsleitung Business Intelligence",
@@ -1193,35 +1639,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
-},
-{
-"title": "Data Analyst - Strategie & Transformation, Bamberg",
-"company": "medatixx",
-"city": "Bamberg",
-"region": "Bayern",
-"posted": "2026-12-02",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2390626-S"
-},
-"ba_ref": "12811-2390626-S",
-"categories": [
-"data_analyst"
-],
-"id": "00d13f8b5d36",
-"first_seen": "2026-12-03",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 3,
-"level": "associate",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Engineer - Remote",
@@ -1249,7 +1667,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Cloud Data Engineer",
@@ -1277,7 +1695,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Engineer Data Hub - Hybrid",
@@ -1305,7 +1723,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Werkstudent:in in Tech – Product Development, BI & Onboarding",
@@ -1335,33 +1753,6 @@
 "last_seen": "2026-12-05"
 },
 {
-"title": "Pricing & Data Analyst (Electric Vehicles)",
-"company": "Octopus Energy Group",
-"city": "Munich (DE)",
-"region": "Bayern",
-"posted": "2026-12-02",
-"remote": false,
-"sources": [
-"arbeitnow"
-],
-"links": {
-"arbeitnow": "https://www.arbeitnow.com/jobs/companies/octopus-energy-group/pricing-data-analyst-electric-vehicles-munich-de-125565"
-},
-"categories": [
-"data_analyst"
-],
-"id": "297980e3fed1",
-"first_seen": "2026-12-03",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
 "title": "Junior Analyst Sales Reporting",
 "company": "AIDA Cruises - German Branch of Costa Crociere S.p.A.",
 "city": "Rostock",
@@ -1387,7 +1778,35 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
+},
+{
+"title": "(Senior) Data Analyst Datenanalyse, Auswertung & Weiterentwicklung",
+"company": "Culligan Deutschland GmbH",
+"city": "Neuss",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-08",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-31eebcaf_JB5308336-S"
+},
+"ba_ref": "13635-31eebcaf_JB5308336-S",
+"categories": [
+"data_analyst"
+],
+"id": "717838bb4927",
+"first_seen": "2026-12-01",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 5,
+"level": "senior",
+"has_jd": true,
+"enriched": 1,
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer",
@@ -1415,7 +1834,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data & Analytics Engineer",
@@ -1444,7 +1863,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer / Microsoft Fabric Engineer",
@@ -1472,7 +1891,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Engineer – Data Integration, Data Warehouse",
@@ -1500,7 +1919,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Analyst BI",
@@ -1529,7 +1948,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Business Intelligence (BI) & Analytics Specialist",
@@ -1557,7 +1976,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "(Senior) Consultant Business Intelligence",
@@ -1585,7 +2004,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Manager Reporting & Analytics iv)",
@@ -1613,7 +2032,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data & Analytics Consultant",
@@ -1641,7 +2060,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Analyst",
@@ -1669,7 +2088,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Pricing & Data Analyst (Electric Vehicles)",
@@ -1697,35 +2116,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
-},
-{
-"title": "(Senior) Data Analyst Datenanalyse, Auswertung & Weiterentwicklung",
-"company": "Culligan Deutschland GmbH",
-"city": "Neuss",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-12-01",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-9af0ae82-6be9-4fd6--S"
-},
-"ba_ref": "12951-9af0ae82-6be9-4fd6--S",
-"categories": [
-"data_analyst"
-],
-"id": "717838bb4927",
-"first_seen": "2026-12-01",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 5,
-"level": "senior",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Datenanalyst Prozessoptimierung",
@@ -1753,7 +2144,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Sachbearbeitung „Digitalisierung, Datenanalyst\\*in“",
@@ -1781,7 +2172,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer",
@@ -1809,7 +2200,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer",
@@ -1837,7 +2228,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer",
@@ -1865,7 +2256,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer",
@@ -1893,7 +2284,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Junior Consultant Big Data Engineer",
@@ -1921,7 +2312,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Senior Data Engineer / BI Developer",
@@ -1950,7 +2341,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Datenanalyst Bauwerksmonitoring",
@@ -1978,7 +2369,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Datenanalyst Stammdatenmanagement in Kassel",
@@ -2006,7 +2397,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Cloud Engineer - MS Fabric / Power BI Platform",
@@ -2034,7 +2425,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Business Engineer für ERP, Power BI und KI",
@@ -2062,7 +2453,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Spezialist Embedded BI / Power BI Integration in Dynamics 365",
@@ -2090,7 +2481,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Financial Reporting & Internal Controls Analyst",
@@ -2118,115 +2509,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
-},
-{
-"title": "Junior IT-Berater – Daten & Business Intelligence",
-"company": "wayunit GmbH",
-"city": "Berlin",
-"region": "Berlin",
-"posted": "2026-12-01",
-"remote": true,
-"sources": [
-"arbeitnow"
-],
-"links": {
-"arbeitnow": "https://www.arbeitnow.com/jobs/companies/wayunit-gmbh/junior-it-berater-daten-business-intelligence-berlin-174355"
-},
-"categories": [
-"bi"
-],
-"id": "c55322ca08a9",
-"first_seen": "2026-12-01",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": null,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Senior Analytics Engineer",
-"company": "Eye Security",
-"city": "Berlin - hybrid",
-"region": "Berlin",
-"posted": "2026-12-01",
-"remote": false,
-"sources": [
-"arbeitnow"
-],
-"links": {
-"arbeitnow": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-analytics-engineer-berlin-293884"
-},
-"categories": [
-"analytics_eng"
-],
-"id": "2516929e4381",
-"first_seen": "2026-12-01",
-"jd_lang": "en",
-"jd_lang_basis": "jd",
-"german": "not_needed",
-"exp_min": null,
-"level": "senior",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Manager * Consulting Energiewirtschaft",
-"company": "UNITY Consulting & Innovation",
-"city": "Cologne",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-12-01",
-"remote": false,
-"sources": [
-"arbeitnow"
-],
-"links": {
-"arbeitnow": "https://www.arbeitnow.com/jobs/companies/unity-consulting-innovation/manager-consulting-energiewirtschaft-cologne-258662"
-},
-"categories": [
-"energy"
-],
-"id": "929462f22df4",
-"first_seen": "2026-12-01",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 3,
-"level": "associate",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "AI/Data Engineer",
-"company": "Jobgether",
-"city": "Germany",
-"region": "",
-"posted": "2026-12-01",
-"remote": false,
-"sources": [
-"arbeitnow"
-],
-"links": {
-"arbeitnow": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-data-engineer-germany-212042"
-},
-"categories": [
-"analytics_eng"
-],
-"id": "442a736437bc",
-"first_seen": "2026-12-01",
-"jd_lang": "en",
-"jd_lang_basis": "jd",
-"german": "plus",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Business Intelligence & Analytics Specialist Sales",
@@ -2506,7 +2789,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Data Engineer - Fintech - remote",
@@ -2537,1688 +2820,6 @@
 "last_seen": "2026-12-05"
 },
 {
-"title": "Data Engineer",
-"company": "Rheinmetall MAN Military Vehicles Österreich GesmbH",
-"city": "Wien,Liesing",
-"region": "NIEDEROESTERREICH",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17434594-S"
-},
-"ba_ref": "11949-17434594-S",
-"categories": [
-"analytics_eng"
-],
-"id": "3fb3bed00b2b",
-"first_seen": "2026-11-28",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Business Intelligence Engineer/Analytics Engineer , Gunzenhausen",
-"company": "Hetzner Online GmbH",
-"city": "Gunzenhausen am Altmühlsee",
-"region": "Bayern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2386272-S"
-},
-"ba_ref": "12811-2386272-S",
-"categories": [
-"analytics_eng",
-"bi"
-],
-"id": "37a068e499fe",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Senior Analytics Engineer / BI Specialist , Hamburg Zentrale",
-"company": "Detlev Louis",
-"city": "Hamburg",
-"region": "Hamburg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2386824-S"
-},
-"ba_ref": "12811-2386824-S",
-"categories": [
-"analytics_eng",
-"bi"
-],
-"id": "5834f33fe090",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 3,
-"level": "senior",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Stuttgart",
-"region": "Baden-Württemberg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960635-S"
-},
-"ba_ref": "18989-986960635-S",
-"categories": [
-"data_analyst"
-],
-"id": "7060f8ed59e9",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Mannheim",
-"region": "Baden-Württemberg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960629-S"
-},
-"ba_ref": "18989-986960629-S",
-"categories": [
-"data_analyst"
-],
-"id": "ded2f79115db",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Frankfurt am Main",
-"region": "Hessen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960630-S"
-},
-"ba_ref": "18989-986960630-S",
-"categories": [
-"data_analyst"
-],
-"id": "abe19e17fee8",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "München",
-"region": "Bayern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960628-S"
-},
-"ba_ref": "18989-986960628-S",
-"categories": [
-"data_analyst"
-],
-"id": "662c85741a5d",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Bremen",
-"region": "Bremen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960623-S"
-},
-"ba_ref": "18989-986960623-S",
-"categories": [
-"data_analyst"
-],
-"id": "1397b60feffb",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Berlin",
-"region": "Berlin",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960619-S"
-},
-"ba_ref": "18989-986960619-S",
-"categories": [
-"data_analyst"
-],
-"id": "888bd3e3b38c",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Hamburg",
-"region": "Hamburg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960626-S"
-},
-"ba_ref": "18989-986960626-S",
-"categories": [
-"data_analyst"
-],
-"id": "c9cfd33407f0",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Düsseldorf",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960622-S"
-},
-"ba_ref": "18989-986960622-S",
-"categories": [
-"data_analyst"
-],
-"id": "8a2bb98bf1a1",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant Data Analytics Global Transformation Tax",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Köln",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960624-S"
-},
-"ba_ref": "18989-986960624-S",
-"categories": [
-"data_analyst"
-],
-"id": "baa245beb77d",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Datenanalyst Vermögensschadenhaftpflicht",
-"company": "Allianz Deutschland AG",
-"city": "Unterföhring",
-"region": "Bayern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15719-44598016-1126-S"
-},
-"ba_ref": "15719-44598016-1126-S",
-"categories": [
-"data_analyst"
-],
-"id": "1079d5bc92d5",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Data Analyst",
-"company": "KWS SAAT SE & Co. KGaA",
-"city": "Einbeck",
-"region": "Niedersachsen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004082509-S"
-},
-"ba_ref": "10001-1004082509-S",
-"categories": [
-"data_analyst"
-],
-"id": "09ac55a0078a",
-"first_seen": "2026-11-27",
-"jd_lang": "en",
-"jd_lang_basis": "jd",
-"german": "plus",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Data Analyst",
-"company": "MERKUR GROUP",
-"city": "Lübbecke, Westfalen",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": true,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315308-S"
-},
-"ba_ref": "13644-315308-S",
-"categories": [
-"data_analyst"
-],
-"id": "f7450fe0b09f",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 4,
-"level": "associate",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Data Analyst - Advanced Analytics & AI",
-"company": "Advantest Europe GmbH",
-"city": "Böblingen",
-"region": "Baden-Württemberg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12908-065319655-S"
-},
-"ba_ref": "12908-065319655-S",
-"categories": [
-"data_analyst"
-],
-"id": "eba413277900",
-"first_seen": "2026-11-27",
-"jd_lang": "en",
-"jd_lang_basis": "jd",
-"german": "not_needed",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Data Analyst Vertragsmanagement Energie (m|w|d)",
-"company": "envia Mitteldeutsche Energie AG",
-"city": "Kabelsketal",
-"region": "Sachsen-Anhalt",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-10806-1-S"
-},
-"ba_ref": "12728-10806-1-S",
-"categories": [
-"data_analyst"
-],
-"id": "372f375f5644",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": null,
-"level": "unknown",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Kiel",
-"region": "Schleswig-Holstein",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960897-S"
-},
-"ba_ref": "18989-986960897-S",
-"categories": [
-"energy"
-],
-"id": "119b9d275912",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Kiel",
-"region": "Schleswig-Holstein",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960841-S"
-},
-"ba_ref": "18989-986960841-S",
-"categories": [
-"energy"
-],
-"id": "b940614ed6f3",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Stuttgart",
-"region": "Baden-Württemberg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960911-S"
-},
-"ba_ref": "18989-986960911-S",
-"categories": [
-"energy"
-],
-"id": "866906b6ae69",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Saarbrücken",
-"region": "Saarland",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960901-S"
-},
-"ba_ref": "18989-986960901-S",
-"categories": [
-"energy"
-],
-"id": "3f9e0f5eb001",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Nürnberg, Mittelfranken",
-"region": "Bayern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960900-S"
-},
-"ba_ref": "18989-986960900-S",
-"categories": [
-"energy"
-],
-"id": "d824f431b6a2",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Schwerin, Mecklenburg",
-"region": "Mecklenburg-Vorpommern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960903-S"
-},
-"ba_ref": "18989-986960903-S",
-"categories": [
-"energy"
-],
-"id": "5bbf72c07049",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Essen, Ruhr",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960890-S"
-},
-"ba_ref": "18989-986960890-S",
-"categories": [
-"energy"
-],
-"id": "bc6a03e2863d",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Osnabrück",
-"region": "Niedersachsen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960895-S"
-},
-"ba_ref": "18989-986960895-S",
-"categories": [
-"energy"
-],
-"id": "0377992a6042",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Mannheim",
-"region": "Baden-Württemberg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960893-S"
-},
-"ba_ref": "18989-986960893-S",
-"categories": [
-"energy"
-],
-"id": "5f49fca00234",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Kassel, Hessen",
-"region": "Hessen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960884-S"
-},
-"ba_ref": "18989-986960884-S",
-"categories": [
-"energy"
-],
-"id": "0035b4b75b5d",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Hamburg",
-"region": "Hamburg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960888-S"
-},
-"ba_ref": "18989-986960888-S",
-"categories": [
-"energy"
-],
-"id": "8308c33718cb",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Frankfurt am Main",
-"region": "Hessen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960881-S"
-},
-"ba_ref": "18989-986960881-S",
-"categories": [
-"energy"
-],
-"id": "435f7c726103",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "München",
-"region": "Bayern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960889-S"
-},
-"ba_ref": "18989-986960889-S",
-"categories": [
-"energy"
-],
-"id": "5605fe479cff",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Hannover",
-"region": "Niedersachsen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960886-S"
-},
-"ba_ref": "18989-986960886-S",
-"categories": [
-"energy"
-],
-"id": "109aa454c80d",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Leipzig",
-"region": "Sachsen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960887-S"
-},
-"ba_ref": "18989-986960887-S",
-"categories": [
-"energy"
-],
-"id": "68df1a608306",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Duisburg",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960874-S"
-},
-"ba_ref": "18989-986960874-S",
-"categories": [
-"energy"
-],
-"id": "af8201e9865a",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Köln",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960866-S"
-},
-"ba_ref": "18989-986960866-S",
-"categories": [
-"energy"
-],
-"id": "58a159da587d",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Düsseldorf",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960871-S"
-},
-"ba_ref": "18989-986960871-S",
-"categories": [
-"energy"
-],
-"id": "f1d403500339",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Bielefeld",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960868-S"
-},
-"ba_ref": "18989-986960868-S",
-"categories": [
-"energy"
-],
-"id": "c19b3aaf8d96",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Bremen",
-"region": "Bremen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960863-S"
-},
-"ba_ref": "18989-986960863-S",
-"categories": [
-"energy"
-],
-"id": "b6ccfde38ccf",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Erfurt",
-"region": "Thüringen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960869-S"
-},
-"ba_ref": "18989-986960869-S",
-"categories": [
-"energy"
-],
-"id": "a17152c561c0",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - IT Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Berlin",
-"region": "Berlin",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960858-S"
-},
-"ba_ref": "18989-986960858-S",
-"categories": [
-"energy"
-],
-"id": "567935cda0b0",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Stuttgart",
-"region": "Baden-Württemberg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960859-S"
-},
-"ba_ref": "18989-986960859-S",
-"categories": [
-"energy"
-],
-"id": "a4b7f09b91a1",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Osnabrück",
-"region": "Niedersachsen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960861-S"
-},
-"ba_ref": "18989-986960861-S",
-"categories": [
-"energy"
-],
-"id": "1b30b146db77",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Schwerin, Mecklenburg",
-"region": "Mecklenburg-Vorpommern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960855-S"
-},
-"ba_ref": "18989-986960855-S",
-"categories": [
-"energy"
-],
-"id": "a2c11e5771ad",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Saarbrücken",
-"region": "Saarland",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960856-S"
-},
-"ba_ref": "18989-986960856-S",
-"categories": [
-"energy"
-],
-"id": "392bf77ef63c",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "München",
-"region": "Bayern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960853-S"
-},
-"ba_ref": "18989-986960853-S",
-"categories": [
-"energy"
-],
-"id": "d1bfde6a76da",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Hamburg",
-"region": "Hamburg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960850-S"
-},
-"ba_ref": "18989-986960850-S",
-"categories": [
-"energy"
-],
-"id": "3fed616d445b",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Nürnberg, Mittelfranken",
-"region": "Bayern",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960848-S"
-},
-"ba_ref": "18989-986960848-S",
-"categories": [
-"energy"
-],
-"id": "66d792e0c11f",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Mannheim",
-"region": "Baden-Württemberg",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960844-S"
-},
-"ba_ref": "18989-986960844-S",
-"categories": [
-"energy"
-],
-"id": "1a0b6d95ddf2",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Leipzig",
-"region": "Sachsen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960845-S"
-},
-"ba_ref": "18989-986960845-S",
-"categories": [
-"energy"
-],
-"id": "37b9e6ec555e",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Hannover",
-"region": "Niedersachsen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960838-S"
-},
-"ba_ref": "18989-986960838-S",
-"categories": [
-"energy"
-],
-"id": "e55dc08d7112",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Kassel, Hessen",
-"region": "Hessen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960843-S"
-},
-"ba_ref": "18989-986960843-S",
-"categories": [
-"energy"
-],
-"id": "c0ca2bf9f328",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Duisburg",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960837-S"
-},
-"ba_ref": "18989-986960837-S",
-"categories": [
-"energy"
-],
-"id": "b379d1d41ca2",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Frankfurt am Main",
-"region": "Hessen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960834-S"
-},
-"ba_ref": "18989-986960834-S",
-"categories": [
-"energy"
-],
-"id": "3461c4d79270",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Düsseldorf",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960829-S"
-},
-"ba_ref": "18989-986960829-S",
-"categories": [
-"energy"
-],
-"id": "15ce37c4b6e5",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Essen, Ruhr",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960831-S"
-},
-"ba_ref": "18989-986960831-S",
-"categories": [
-"energy"
-],
-"id": "47e468259673",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Köln",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960824-S"
-},
-"ba_ref": "18989-986960824-S",
-"categories": [
-"energy"
-],
-"id": "b8983eb5676a",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Erfurt",
-"region": "Thüringen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960828-S"
-},
-"ba_ref": "18989-986960828-S",
-"categories": [
-"energy"
-],
-"id": "56e9f03673ad",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Bremen",
-"region": "Bremen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960820-S"
-},
-"ba_ref": "18989-986960820-S",
-"categories": [
-"energy"
-],
-"id": "15d69e4bdbb8",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Bielefeld",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960817-S"
-},
-"ba_ref": "18989-986960817-S",
-"categories": [
-"energy"
-],
-"id": "f7ae8cbea49d",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Consultant - SAP-Beratung Energiewirtschaft",
-"company": "PricewaterhouseCoopers GmbH WPG",
-"city": "Berlin",
-"region": "Berlin",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960823-S"
-},
-"ba_ref": "18989-986960823-S",
-"categories": [
-"energy"
-],
-"id": "98f60d9c2937",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
-"title": "Business Analyst Reporting & Planung",
-"company": "Vonovia Recruiting DE",
-"city": "Bochum",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-11-27",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-0a22b285-6d03-4f83--S"
-},
-"ba_ref": "12951-0a22b285-6d03-4f83--S",
-"categories": [
-"bi"
-],
-"id": "bf6cd0ac7c91",
-"first_seen": "2026-11-27",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 2,
-"level": "associate",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
-},
-{
 "title": "(Senior) Oracle Data Warehouse / BI-Developer",
 "company": "virtual7 GmbH",
 "city": "Karlsruhe, Baden-Württemberg, Deutschland",
@@ -4243,7 +2844,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "Junior Specialist Data Analytics Logistics",
@@ -4271,7 +2872,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
+"last_seen": "2026-12-08"
 },
 {
 "title": "AI & Data Engineer",
@@ -4299,34 +2900,6 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-07"
-},
-{
-"title": "(Senior) Entwickler Business Intelligence",
-"company": "MID",
-"city": "Nürnberg, Mittelfranken",
-"region": "Bayern",
-"posted": "2026-11-27",
-"remote": true,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-315313-S"
-},
-"ba_ref": "13644-315313-S",
-"categories": [
-"bi"
-],
-"id": "a51b0e12a5e5",
-"first_seen": "2026-11-17",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 3,
-"level": "senior",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-04"
+"last_seen": "2026-12-08"
 }
 ]
