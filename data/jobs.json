@@ -1,5 +1,674 @@
 [
 {
+"title": "(Junior) Data & Analytics Engineer",
+"company": "Deutsche Glasfaser",
+"city": "Düsseldorf",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022373047-S"
+},
+"ba_ref": "12288-5022373047-S",
+"categories": [
+"analytics_eng",
+"data_analyst"
+],
+"id": "1d469a222f0f",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "entry",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Engineer",
+"company": "Dirk Rossmann GmbH",
+"city": "Burgwedel",
+"region": "Niedersachsen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12942-1664420-1-S"
+},
+"ba_ref": "12942-1664420-1-S",
+"categories": [
+"analytics_eng"
+],
+"id": "e025532e7bf2",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Werkstudent HSEQ Datenvisualisierung Power BI",
+"company": "Schleswig-Holstein Netz GmbH",
+"city": "Quickborn, Kreis Pinneberg",
+"region": "Schleswig-Holstein",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021708378-S"
+},
+"ba_ref": "12288-5021708378-S",
+"categories": [
+"bi"
+],
+"id": "2e7317f1c8c8",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "student",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Junior Data-Analyst",
+"company": "Deutsche Bahn AG",
+"city": "Biederitz",
+"region": "Sachsen-Anhalt",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1664444-1-S"
+},
+"ba_ref": "12456-1664444-1-S",
+"categories": [
+"data_analyst"
+],
+"id": "4915bb8e0dd8",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "entry",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Werkscontroller mit Schwerpunkt Business Intelligence (BI)",
+"company": "Popp Feinkost GmbH",
+"city": "Kaltenkirchen, Holstein",
+"region": "Schleswig-Holstein",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022612592-S"
+},
+"ba_ref": "12288-5022612592-S",
+"categories": [
+"bi"
+],
+"id": "e6b8864ebc21",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Business Intelligence-Architekt im Gesundheitswesen",
+"company": "Gemeinnützige Gesellschaft der Franziskanerinnen zu  Olpe mbH",
+"city": "Troisdorf",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16707-0069409398-S"
+},
+"ba_ref": "16707-0069409398-S",
+"categories": [
+"bi"
+],
+"id": "8b9a614f90c6",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Leitung Digitale Transformation & Business Intelligence",
+"company": "True Wilderness GmbH",
+"city": "Friesoythe",
+"region": "Niedersachsen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022783090-S"
+},
+"ba_ref": "12288-5022783090-S",
+"categories": [
+"bi"
+],
+"id": "9789db8b93a3",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "lead",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Scientist Schwerpunkt Datenanalyse & Business Intelligence",
+"company": "Railpool GmbH",
+"city": "München",
+"region": "Bayern",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12963-2580848671-S"
+},
+"ba_ref": "12963-2580848671-S",
+"categories": [
+"bi"
+],
+"id": "c0ce0a8cc8d0",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 2,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Analyst",
+"company": "HyPlus Solutions GmbH",
+"city": "Ratingen",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": true,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55603-YF-S"
+},
+"ba_ref": "12117-YF-55603-YF-S",
+"categories": [
+"data_analyst"
+],
+"id": "2098593d64d7",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Quereinsteiger Data Analyst",
+"company": "StackFuel GmbH",
+"city": "Hamburg",
+"region": "Hamburg",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022063707-S"
+},
+"ba_ref": "12288-5022063707-S",
+"categories": [
+"data_analyst"
+],
+"id": "ce3a73b3b8ee",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "entry",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Analyst Karten & Payment",
+"company": "Finanz Informatik",
+"city": "Münster, Westfalen",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": true,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-316058-S"
+},
+"ba_ref": "13644-316058-S",
+"categories": [
+"data_analyst"
+],
+"id": "205dbabfb0ed",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "entry",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Datenanalyst",
+"company": "Finanz Informatik GmbH & Co. KG",
+"city": "Münster, Westfalen",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022123425-S"
+},
+"ba_ref": "12288-5022123425-S",
+"categories": [
+"data_analyst"
+],
+"id": "d799e3a28721",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 2,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Engineer",
+"company": "OMV Downstream GmbH",
+"city": "Mannswörth",
+"region": "NIEDEROESTERREICH",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17448121-S"
+},
+"ba_ref": "11949-17448121-S",
+"categories": [
+"analytics_eng"
+],
+"id": "890735b89d3a",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "en",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 5,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Engineer",
+"company": "HyPlus Solutions GmbH",
+"city": "Ratingen",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": true,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-55602-YF-S"
+},
+"ba_ref": "12117-YF-55602-YF-S",
+"categories": [
+"analytics_eng"
+],
+"id": "a3cdc3ad28a1",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Quereinsteiger Data Engineer",
+"company": "StackFuel GmbH",
+"city": "Hamburg",
+"region": "Hamburg",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022277481-S"
+},
+"ba_ref": "12288-5022277481-S",
+"categories": [
+"analytics_eng"
+],
+"id": "efb9efbd9de3",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 0,
+"level": "entry",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Data Engineer / Scientist Payment",
+"company": "S-Payment GmbH",
+"city": "Stuttgart",
+"region": "Baden-Württemberg",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021773068-S"
+},
+"ba_ref": "12288-5021773068-S",
+"categories": [
+"analytics_eng"
+],
+"id": "1481bddb406c",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Koordinator*in für Energiedaten und Marktprozesse",
+"company": "Stromnetz Berlin GmbH",
+"city": "Berlin",
+"region": "Berlin",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022842486-S"
+},
+"ba_ref": "12288-5022842486-S",
+"categories": [
+"energy"
+],
+"id": "4e6a309a6ad7",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Fachkraft Energiedatenmanagement",
+"company": "Stadtwerk am See GmbH & Co. KG",
+"city": "Friedrichshafen",
+"region": "Baden-Württemberg",
+"posted": "2026-12-15",
+"remote": true,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004161846-S"
+},
+"ba_ref": "10001-1004161846-S",
+"categories": [
+"energy"
+],
+"id": "dd887709f1a5",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "unknown",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Junior Analyst Sales Reporting",
+"company": "AIDA Cruises",
+"city": "Rostock",
+"region": "Mecklenburg-Vorpommern",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12518-VRPHFT-7UV-S"
+},
+"ba_ref": "12518-VRPHFT-7UV-S",
+"categories": [
+"bi"
+],
+"id": "9d7b324e38ed",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": null,
+"level": "entry",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Business Analyst Meldewesen Common Reporting",
+"company": "Finanz Informatik GmbH & Co. KG",
+"city": "Münster, Westfalen",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitsagentur"
+],
+"links": {
+"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022030036-S"
+},
+"ba_ref": "12288-5022030036-S",
+"categories": [
+"bi"
+],
+"id": "b105449b99e3",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Medical Data Analyst – medizinische Interpretation von Real-World-Daten",
+"company": "DocCheck AG",
+"city": "Köln, Nordrhein-Westfalen, Deutschland",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitnow"
+],
+"links": {
+"arbeitnow": "https://www.arbeitnow.com/jobs/companies/doccheck-ag/medical-data-analyst-medizinische-interpretation-von-real-world-daten-koln-57122"
+},
+"categories": [
+"data_analyst"
+],
+"id": "fab35cc1c59e",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 4,
+"level": "associate",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Senior Data Engineer - Azure Cloud - german speaking",
+"company": "KRALLMANN AG",
+"city": "Berlin",
+"region": "Berlin",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitnow"
+],
+"links": {
+"arbeitnow": "https://www.arbeitnow.com/jobs/companies/krallmann-ag/senior-data-engineer-azure-cloud-german-speaking-berlin-8711"
+},
+"categories": [
+"analytics_eng"
+],
+"id": "30264d3da51b",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "(Senior) Data Engineer – PostgreSQL",
+"company": "IP Dynamics GmbH",
+"city": "Dortmund",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitnow"
+],
+"links": {
+"arbeitnow": "https://www.arbeitnow.com/jobs/companies/ip-dynamics-gmbh/senior-data-engineer-postgresql-dortmund-282454"
+},
+"categories": [
+"analytics_eng"
+],
+"id": "aca3c271532c",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 5,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
+"title": "Senior Power BI Consultant",
+"company": "Datasolut Gmbh",
+"city": "Köln",
+"region": "Nordrhein-Westfalen",
+"posted": "2026-12-15",
+"remote": false,
+"sources": [
+"arbeitnow"
+],
+"links": {
+"arbeitnow": "https://www.arbeitnow.com/jobs/companies/datasolut-gmbh/senior-power-bi-consultant-koln-25206"
+},
+"categories": [
+"bi"
+],
+"id": "b0103f553be2",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"jd_lang": "de",
+"jd_lang_basis": "jd",
+"german": "required",
+"exp_min": 3,
+"level": "senior",
+"has_jd": true,
+"enriched": 1
+},
+{
 "title": "Data Engineer/ Analytics Engineer",
 "company": "BV Bestseller Verlag GmbH",
 "city": "Bochum",
@@ -18,14 +687,14 @@
 ],
 "id": "033d24d5a40c",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 2,
 "level": "associate",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Analyst Controlling & Business Intelligence",
@@ -47,14 +716,14 @@
 ],
 "id": "2d86bd745d1c",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Specialist Business Intelligence & Application Integration , Stuttgart",
@@ -75,14 +744,14 @@
 ],
 "id": "d635cb231f2a",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 3,
 "level": "associate",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Kiwigrid GmbH: Business Controller – Sales, Produkte & Business Intelligence",
@@ -131,14 +800,14 @@
 ],
 "id": "c10bff1168be",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 0,
 "level": "senior",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Analytics & AI Entwickler* in",
@@ -187,14 +856,14 @@
 ],
 "id": "443d0a4a3d46",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Coordinator HR Reporting & Systems",
@@ -215,14 +884,14 @@
 ],
 "id": "56676a2f1d77",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": null,
 "level": "unknown",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Engineer",
@@ -242,14 +911,14 @@
 ],
 "id": "8c7e1ee6abbc",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 3,
 "level": "associate",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Data Engineer",
@@ -269,14 +938,14 @@
 ],
 "id": "426bca703fa4",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 5,
 "level": "senior",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Analyst",
@@ -296,14 +965,14 @@
 ],
 "id": "885d77d391e0",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 3,
 "level": "associate",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Aviation Data Engineer (Finance & Cost)",
@@ -350,14 +1019,14 @@
 ],
 "id": "a3aa2d9a2657",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "en",
 "jd_lang_basis": "jd",
 "german": "plus",
 "exp_min": null,
 "level": "senior",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Data Analyst, Product",
@@ -377,14 +1046,14 @@
 ],
 "id": "ec298f3c8733",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "en",
 "jd_lang_basis": "jd",
 "german": "not_needed",
 "exp_min": 6,
 "level": "senior",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "836/B - Data Analyst Karten & Payment",
@@ -405,14 +1074,14 @@
 ],
 "id": "908d9efa0a45",
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-14",
 "jd_lang": "de",
 "jd_lang_basis": "jd",
 "german": "required",
 "exp_min": 0,
 "level": "entry",
 "has_jd": true,
-"enriched": 1
+"enriched": 1,
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Data Engineer",
@@ -439,7 +1108,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Analytics Engineer - Data Platform",
@@ -467,7 +1136,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Business Intelligence Consultant",
@@ -495,7 +1164,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Engineer - Data Warehouse & Lakehouse",
@@ -523,7 +1192,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Data Engineer - Data Warehouse & Lakehouse",
@@ -551,7 +1220,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Engineer - Data Platform & Ontology",
@@ -579,14 +1248,14 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Power BI, Fabric & Datenbank Experte",
 "company": "Weiler Consult GmbH",
 "city": "Berlin",
 "region": "Berlin",
-"posted": "2026-12-12",
+"posted": "2026-12-15",
 "remote": true,
 "sources": [
 "arbeitnow"
@@ -606,7 +1275,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Investor Reporting Fund Investments",
@@ -633,7 +1302,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "836/B - Data Analyst Karten & Payment",
@@ -689,7 +1358,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Analyst Karten & Payment",
@@ -717,7 +1386,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Datenanalyst*in/ Datenstrateg*in",
@@ -745,7 +1414,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Engineer",
@@ -773,7 +1442,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Engineer",
@@ -801,7 +1470,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Engineer",
@@ -829,7 +1498,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Analyst",
@@ -938,7 +1607,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Analyst",
@@ -966,7 +1635,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Analyst iTWO",
@@ -994,7 +1663,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Data Engineer",
@@ -1022,7 +1691,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Data Engineer",
@@ -1050,7 +1719,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Datenanalyst Bauwerksmonitoring",
@@ -1078,7 +1747,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Data Engineer – Schwerpunkt Databricks",
@@ -1214,7 +1883,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Marketing Data Analyst",
@@ -1242,7 +1911,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Marketing Data Analyst",
@@ -1270,7 +1939,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Manager Controlling & Data Analytics",
@@ -1298,7 +1967,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Senior Data Engineer",
@@ -1354,7 +2023,7 @@
 "level": "unknown",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Business Analyst Reporting & Planung",
@@ -1382,7 +2051,7 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "BI Analyst – Schwerpunkt Qlik Sense",
@@ -2029,146 +2698,6 @@
 "last_seen": "2026-12-14"
 },
 {
-"title": "Data & Integration Engineer – ERP und BI",
-"company": "DOMICIL SE",
-"city": "Hamburg",
-"region": "Hamburg",
-"posted": "2026-12-04",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16759-0069198907-S"
-},
-"ba_ref": "16759-0069198907-S",
-"categories": [
-"bi"
-],
-"id": "ad8ff9a570f9",
-"first_seen": "2026-12-05",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 3,
-"level": "associate",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-11"
-},
-{
-"title": "Senior Business Intelligence Analyst Sales",
-"company": "DPD Deutschland GmbH",
-"city": "Aschaffenburg",
-"region": "Bayern",
-"posted": "2026-12-04",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16088-3157894_4111950-S"
-},
-"ba_ref": "16088-3157894_4111950-S",
-"categories": [
-"bi"
-],
-"id": "ee3a3920a662",
-"first_seen": "2026-12-05",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 3,
-"level": "senior",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-11"
-},
-{
-"title": "Teamleiter Data, Reporting & Analytics",
-"company": "lekker Energie GmbH",
-"city": "Berlin",
-"region": "Berlin",
-"posted": "2026-12-04",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004113385-S"
-},
-"ba_ref": "10001-1004113385-S",
-"categories": [
-"bi"
-],
-"id": "5b35754bb48c",
-"first_seen": "2026-12-05",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 5,
-"level": "lead",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-11"
-},
-{
-"title": "Data Analyst",
-"company": "Heinrich-Heine-Universität Düsseldorf",
-"city": "Düsseldorf",
-"region": "Nordrhein-Westfalen",
-"posted": "2026-12-04",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14089-01518974-S"
-},
-"ba_ref": "14089-01518974-S",
-"categories": [
-"data_analyst"
-],
-"id": "3c70fe677d7f",
-"first_seen": "2026-12-05",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 3,
-"level": "associate",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-11"
-},
-{
-"title": "Data Engineer",
-"company": "Wall GmbH Unternehmenszentrale",
-"city": "Berlin",
-"region": "Berlin",
-"posted": "2026-12-04",
-"remote": false,
-"sources": [
-"arbeitsagentur"
-],
-"links": {
-"arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15205-0069191532-S"
-},
-"ba_ref": "15205-0069191532-S",
-"categories": [
-"analytics_eng"
-],
-"id": "17f82fa912da",
-"first_seen": "2026-12-05",
-"jd_lang": "de",
-"jd_lang_basis": "jd",
-"german": "required",
-"exp_min": 0,
-"level": "entry",
-"has_jd": true,
-"enriched": 1,
-"last_seen": "2026-12-11"
-},
-{
 "title": "Senior Data Engineer",
 "company": "HyPlus Solutions GmbH",
 "city": "Ratingen",
@@ -2222,7 +2751,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "(Senior) Data Analyst Datenanalyse, Auswertung & Weiterentwicklung",
@@ -2277,7 +2806,7 @@
 "level": "senior",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "Junior Specialist Data Analytics Logistics",
@@ -2305,7 +2834,7 @@
 "level": "entry",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 },
 {
 "title": "AI & Data Engineer",
@@ -2333,6 +2862,6 @@
 "level": "associate",
 "has_jd": true,
 "enriched": 1,
-"last_seen": "2026-12-14"
+"last_seen": "2026-12-16"
 }
 ]
