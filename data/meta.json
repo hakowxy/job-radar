@@ -1,25 +1,25 @@
 {
- "run_at": "2026-12-16T15:59:48Z",
- "today": "2026-12-16",
- "new_today": 14,
- "total": 117,
+ "run_at": "2026-12-17T11:42:19Z",
+ "today": "2026-12-17",
+ "new_today": 15,
+ "total": 129,
  "sources": [
   {
    "id": "arbeitsagentur",
    "label": "联邦劳动局 Jobbörse",
    "ok": true,
-   "fetched": 302,
-   "kept": 93,
-   "seconds": 7.0,
+   "fetched": 331,
+   "kept": 101,
+   "seconds": 7.3,
    "note": "endpoint /pc/v6/jobs"
   },
   {
    "id": "arbeitnow",
    "label": "Arbeitnow",
    "ok": true,
-   "fetched": 793,
-   "kept": 16,
-   "seconds": 20.9,
+   "fetched": 805,
+   "kept": 19,
+   "seconds": 20.7,
    "note": ""
   },
   {
@@ -55,8 +55,8 @@
   "where": "Deutschland"
  },
  "enrich": {
-  "analysed": 14,
-  "with_jd": 14,
+  "analysed": 15,
+  "with_jd": 15,
   "ba_detail_endpoint": "/pc/v4/jobdetails/{b64}"
  }
 }
